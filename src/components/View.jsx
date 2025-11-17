@@ -8,17 +8,25 @@ const View = () => {
 
     const styles = {
         border:"2px solid red",
-        height:"300px",
+        minHeight:"500px",
         display:"flex",
         flexWrap:"wrap",
         justifyContent:"space-around",
         alignItems:"center",
         flexDirection:"row"
     }
-    const list ={
-            border:"2px solid green"
-    }
-
+  const list = {
+    border: "2px solid green",
+    height: "100px",
+    width: "300px",         // FIXED
+    padding: "10px",
+    margin: "10px",
+    listStyle: "none",
+    display:"flex",
+    flexWrap:"wrap",
+    justifyContent:"space-around",
+       alignItems:"center",
+  };
     useEffect(()=>{
 
         const fetchJson = async() =>{
